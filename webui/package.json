@@ -12,7 +12,7 @@
     "openapi": "cargo build --package arroyo-openapi  && pnpm exec openapi-typescript $(pwd)/../target/api-spec.json --output $(pwd)/src/gen/api-types.ts"
   },
   "dependencies": {
-    "@babel/core": "^7.26.10",
+    "@babel/core": "^7.29.6",
     "@chakra-ui/anatomy": "^2.3.4",
     "@chakra-ui/icons": "^2.2.4",
     "@chakra-ui/pro-theme": "^0.0.57",
@@ -35,14 +35,14 @@
     "@types/react-syntax-highlighter": "^15.5.13",
     "ag-grid-community": "^31.3.4",
     "ag-grid-react": "^31.3.4",
-    "ajv": "^8.17.1",
+    "ajv": "^8.18.0",
     "ajv-formats": "^2.1.1",
     "d3": "^7.9.0",
     "dagre": "^0.8.5",
     "downshift": "^8.5.0",
     "formik": "^2.4.6",
     "framer-motion": "^10.18.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "metrics-graphics": "3.0.0-beta1",
     "monaco-editor": "^0.34.1",
     "monaco-sql-languages": "^0.9.5",
@@ -72,9 +72,9 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-unused-imports": "^2.0.0",
     "openapi-typescript": "^7",
-    "postcss": "^8.5.3",
+    "postcss": "^8.5.23",
     "prettier": "^2.8.8",
     "typescript": "^5.8",
-    "vite": "^8.0.16"
+    "vite": "^8.1.7"
   }
 }
